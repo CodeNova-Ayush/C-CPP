@@ -178,6 +178,7 @@
 | [0100-same-tree](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0279-perfect-squares](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0279-perfect-squares) |
 | [0404-sum-of-left-leaves](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0513-find-bottom-left-tree-value) |
 ## Stack
@@ -233,6 +234,7 @@
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0055-jump-game) |
+| [0279-perfect-squares](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0279-perfect-squares) |
 | [0410-split-array-largest-sum](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0410-split-array-largest-sum) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0871-minimum-number-of-refueling-stops) |
 ## Greedy
@@ -265,6 +267,7 @@
 |  |
 | ------- |
 | [0172-factorial-trailing-zeroes](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0172-factorial-trailing-zeroes) |
+| [0279-perfect-squares](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0279-perfect-squares) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -312,4 +315,12 @@
 |  |
 | ------- |
 | [0113-path-sum-ii](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0113-path-sum-ii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
