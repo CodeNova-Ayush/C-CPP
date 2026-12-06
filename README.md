@@ -68,6 +68,7 @@
 | [0014-longest-common-prefix](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0014-longest-common-prefix) |
 | [0055-jump-game](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0055-jump-game) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
 | [0215-kth-largest-element-in-an-array](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0215-kth-largest-element-in-an-array) |
 | [0410-split-array-largest-sum](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0410-split-array-largest-sum) |
 | [0860-lemonade-change](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0860-lemonade-change) |
@@ -87,6 +88,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0020-valid-parentheses) |
+| [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
 | [0844-backspace-string-compare](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/CodeNova-Ayush/C-CPP/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/CodeNova-Ayush/C-CPP/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -98,6 +100,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/CodeNova-Ayush/C-CPP/tree/master/1707-maximum-xor-with-an-element-from-array) |
 | [1803-count-pairs-with-xor-in-a-range](https://github.com/CodeNova-Ayush/C-CPP/tree/master/1803-count-pairs-with-xor-in-a-range) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/CodeNova-Ayush/C-CPP/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
@@ -234,6 +237,7 @@
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0055-jump-game) |
+| [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
 | [0279-perfect-squares](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0279-perfect-squares) |
 | [0410-split-array-largest-sum](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0410-split-array-largest-sum) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0871-minimum-number-of-refueling-stops) |
@@ -253,6 +257,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
 | [0355-design-twitter](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0355-design-twitter) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/CodeNova-Ayush/C-CPP/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/CodeNova-Ayush/C-CPP/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
@@ -323,4 +328,12 @@
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0279-perfect-squares) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
