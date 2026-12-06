@@ -66,6 +66,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0014-longest-common-prefix) |
+| [0036-valid-sudoku](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0036-valid-sudoku) |
 | [0055-jump-game](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0055-jump-game) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
@@ -257,6 +258,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0036-valid-sudoku) |
 | [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
 | [0355-design-twitter](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0355-design-twitter) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/CodeNova-Ayush/C-CPP/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
@@ -336,4 +338,8 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
