@@ -70,6 +70,7 @@
 | [0055-jump-game](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0055-jump-game) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
+| [0198-house-robber](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0215-kth-largest-element-in-an-array) |
 | [0410-split-array-largest-sum](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0410-split-array-largest-sum) |
 | [0648-replace-words](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0648-replace-words) |
@@ -243,6 +244,7 @@
 | [0055-jump-game](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
+| [0198-house-robber](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0198-house-robber) |
 | [0279-perfect-squares](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0279-perfect-squares) |
 | [0410-split-array-largest-sum](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0509-fibonacci-number) |
