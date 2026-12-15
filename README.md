@@ -93,6 +93,7 @@
 | [0020-valid-parentheses](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0020-valid-parentheses) |
 | [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
 | [0648-replace-words](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0648-replace-words) |
+| [0664-strange-printer](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0664-strange-printer) |
 | [0844-backspace-string-compare](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/CodeNova-Ayush/C-CPP/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/CodeNova-Ayush/C-CPP/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -248,6 +249,7 @@
 | [0279-perfect-squares](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0279-perfect-squares) |
 | [0410-split-array-largest-sum](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0509-fibonacci-number) |
+| [0664-strange-printer](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0664-strange-printer) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0871-minimum-number-of-refueling-stops) |
 ## Greedy
 |  |
