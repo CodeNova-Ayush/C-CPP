@@ -69,6 +69,7 @@
 | [0036-valid-sudoku](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0036-valid-sudoku) |
 | [0055-jump-game](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0055-jump-game) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0135-candy](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0135-candy) |
 | [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0215-kth-largest-element-in-an-array) |
@@ -255,6 +256,7 @@
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0055-jump-game) |
+| [0135-candy](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0135-candy) |
 | [0410-split-array-largest-sum](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0410-split-array-largest-sum) |
 | [0860-lemonade-change](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0860-lemonade-change) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0871-minimum-number-of-refueling-stops) |
