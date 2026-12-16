@@ -65,6 +65,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0014-longest-common-prefix) |
 | [0036-valid-sudoku](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0036-valid-sudoku) |
 | [0055-jump-game](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0055-jump-game) |
@@ -269,6 +270,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0036-valid-sudoku) |
 | [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
 | [0355-design-twitter](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0355-design-twitter) |
