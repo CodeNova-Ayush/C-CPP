@@ -68,6 +68,7 @@
 | [0001-two-sum](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0014-longest-common-prefix) |
 | [0036-valid-sudoku](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0036-valid-sudoku) |
+| [0042-trapping-rain-water](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0055-jump-game) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0130-surrounded-regions](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0130-surrounded-regions) |
@@ -199,6 +200,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0042-trapping-rain-water) |
 | [0144-binary-tree-preorder-traversal](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0155-min-stack) |
 | [0844-backspace-string-compare](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0844-backspace-string-compare) |
@@ -226,6 +228,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0042-trapping-rain-water) |
 | [0844-backspace-string-compare](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0844-backspace-string-compare) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/CodeNova-Ayush/C-CPP/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/CodeNova-Ayush/C-CPP/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -247,6 +250,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0139-word-break) |
@@ -372,4 +376,8 @@
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0130-surrounded-regions) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/CodeNova-Ayush/C-CPP/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
